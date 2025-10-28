@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>COUSE REGISTRATION FORM</title>
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+
+    <form action="/Forms/response.html" style="width: 500px">
+      <fieldset>
+        <legend>Personal Details</legend>
+        <table>
+          <tr>
+            <td><label>First Name</label></td>
+            <td>
+              <input
+                type="text"
+                name="FN"
+                placeholder="Ex:Sai"
+                size="15"
+                minlength="3"
+                required
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label>Surname</label></td>
+            <td>
+              <input type="text" name="LN" placeholder="Ex:Reddy" size="15" />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label>Mobile Number</label></td>
+            <td>
+              <input
+                type="tel"
+                name="mob"
+                placeholder="9876543210"
+                size="15"
+                required
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label>Email</label></td>
+            <td>
+              <input
+                type="Email"
+                name="mail"
+                placeholder="Ex:Sai@gmail.com"
+                size="15"
+                required
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label>Password</label></td>
+            <td>
+              <input
+                type="password"
+                name="pwd"
+                placeholder="min 5 characters"
+                size="15"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label>Confirm Password</label></td>
+            <td>
+              <input
+                type="password"
+                name="cwpwd"
+                placeholder="min 5 characters"
+                size="15"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label>DOB</label></td>
+            <td><input type="date" name="dob" /></td>
+          </tr>
+
+          <tr>
+            <td><label>Gender</label></td>
+            <td>
+              <input type="radio" name="gender" value="M" id="male" /><label
+                for="male"
+                >Male</label
+              >
+              <input type="radio" name="gender" value="F" id="female" /><label
+                for="female"
+                >Female</label
+              >
+              <input type="radio" name="gender" value="C" id="custom" /><label
+                for="custom"
+                >Custom</label
+              >
+            </td>
+          </tr>
+
+          <tr>
+            <td><label>Select Country</label></td>
+            <td>
+              <select name="country">
+                <option value="">---Select Country---</option>
+                <option value="INDIA">INDIA</option>
+                <option value="USA">USA</option>
+                <option value="CHINA">CHINA</option>
+              </select>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label>Upload Picture</label></td>
+            <td><input type="file" multiple "name="pic" /></td>
+          </tr>
+
+          <tr>
+            <td><input type="reset" /></td>
+          </tr>
+        </table>
+      </fieldset>
+
+      <fieldset>
+        <legend>Course Details</legend>
+        <label>Select Course</label>
+        <select name="course">
+          <option value="">-----Select Course-----</option>
+          <option value="JFS">Java Full Stack</option>
+          <option value="PFS">Python Full Stack</option>
+          <option value="CJ">Core Java</option>
+          <option value="PDS">Python for Data Science</option></select
+        ><br />
+        <label>Delivery Mode</label>
+        <input type="checkbox" name="mode1" value="ON" />Online
+        <input type="checkbox" name="mode2" value="OFF" />Offline<br />
+
+        <label>Comments</label><br />
+        <textarea style="resize: none" rows="4" cols="40"></textarea><br />
+        <input type="Submit" name="" id="" />
+      </fieldset>
+    </form>
+  </body>
+</html>
